@@ -6,6 +6,7 @@ import { COLORS, RADIUS, SPACING } from '@/theme/tokens';
 
 const CATEGORY_ICON_MAP: Record<string, keyof typeof Ionicons.glyphMap> = {
   'coconut-products': 'water-outline',
+  'healthy-essentials': 'heart-outline',
   honey: 'sunny-outline',
   milletproducts: 'nutrition-outline',
   'palm-products': 'leaf-outline',

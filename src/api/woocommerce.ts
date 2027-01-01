@@ -269,7 +269,7 @@ export async function fetchStoreCatalog(): Promise<CatalogFetchResult> {
     const products = rawProducts.map(mapProduct);
     const categories = rawCategories
       .map(mapCategory)
-      .filter((c) => c.count > 0);
+      .filter((c) => c.count > 0 && c.slug !== 'uncategorized');
 
     if (products.length > 0) {
       const resolvedCategories =

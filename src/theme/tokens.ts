@@ -71,9 +71,9 @@ export const STORE_INFO = {
   address: '118, Palani Road, Udumalaipettai, Tiruppur, Tamil Nadu - 642126, India',
   freeShippingThreshold: 499,
   featuredProductSlugs: [
-    'cold-pressed-coconut-oil',
-    'palmora-palm-sugar-candy',
-    'pearl-millet-chikkies',
-    'premium-foxtail-millet-sevai',
+    'premium-raw-forest-honey',
+    'health-mix-500-g',
+    'multi-millet-chocolate-pancake-mix-500g',
+    'multi-millet-mixed-fruit-pancake-mix-500g',
   ],
 } as const;
